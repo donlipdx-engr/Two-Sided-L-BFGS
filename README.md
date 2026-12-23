@@ -1,6 +1,6 @@
 # Two-Sided-L-BFGS
 
-## Citation
+## Citation(s)
 
 The following citation corresponds to the original paper:
 
