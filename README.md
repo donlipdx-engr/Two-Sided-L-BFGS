@@ -2,14 +2,22 @@
 
 This is the complementary repository for [Two-Sided L-BFGS](https://arxiv.org/abs/2612.36017v1), a condition-number safeguarded variant of L-BFGS ([Liu and Nocedal (1989](https://link.springer.com/article/10.1007/BF01589116)).
 
-```Two-Sided L-BFGS/
+```text
 Two-Sided L-BFGS/
 ├── num_exps/
+│   ├── ablation_ginzburgLandau.py
+│   ├── autoencoder_exp.py
+│   ├── dixmaana_exp.py
+│   ├── ginzburg_landau_exp.py
+│   ├── lennard_Jones_exp.py
+│   └── rosenbrock_exp.py
+├── scipy_implementation/
+│   └── scipy_tslbfgs.py
 ├── standalone_implementations/
-│   └── twosided_lbfgs.jl
+│   ├── twosided_lbfgs.jl
+│   └── twosided_lbfgs.py
 └── README.md
 ```
-
 
 ## Abstract (Extension Paper)
 
