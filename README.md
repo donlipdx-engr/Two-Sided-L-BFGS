@@ -22,6 +22,15 @@ Two-Sided L-BFGS/
 └── README.md
 ```
 
+## Requirements (Python)
+
+```text
+numpy>=1.26.4
+scipy>=1.13.1
+matplotlib>=3.10.1
+pytest>=7.4.4
+```
+
 ## Quickstart
 
 Install the Python dependencies (NumPy, SciPy, Matplotlib) and run the drop-in SciPy wrapper on a 10-D Rosenbrock problem as a test:
