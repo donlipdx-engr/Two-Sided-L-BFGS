@@ -3,7 +3,7 @@
 <img width="817" height="332" alt="plots_3d_lennardJones" src="https://github.com/user-attachments/assets/23698270-8354-40a9-a261-07735874b5a7" />
 
 
-This is the complementary repository for [Two-Sided L-BFGS](https://arxiv.org/abs/2612.36017v1), a condition-number safeguarded variant of L-BFGS ([Liu and Nocedal (1989](https://link.springer.com/article/10.1007/BF01589116)). Two-Sided L-BFGS is a variant of L-BFGS designed to prevent numerical instability and condition number divergence on ill-conditioned, nonconvex problems for large-scale machine learning and scientific computing. 
+This is the companion repository for [Two-Sided L-BFGS](https://arxiv.org/abs/2612.36017v1), a condition-number safeguarded variant of L-BFGS ([Liu and Nocedal (1989](https://link.springer.com/article/10.1007/BF01589116)). Two-Sided L-BFGS is a variant of L-BFGS designed to prevent numerical instability and condition number divergence on ill-conditioned, nonconvex problems for large-scale machine learning and scientific computing. 
 
 ```text
 Two-Sided L-BFGS/
