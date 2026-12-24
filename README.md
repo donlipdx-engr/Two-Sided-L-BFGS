@@ -22,6 +22,32 @@ Two-Sided L-BFGS/
 └── README.md
 ```
 
+## Quickstart
+
+Install the Python dependencies (NumPy, SciPy, Matplotlib) and run the drop-in SciPy wrapper on a 10-D Rosenbrock problem as a test:
+
+```python
+import numpy as np
+from scipy.optimize import minimize
+from scipy_implementation.scipy_tslbfgs import two_sided_lbfgs
+
+def rosenbrock(x):
+    f = np.sum(100.0 * (x[1:] - x[:-1]**2)**2 + (1.0 - x[:-1])**2)
+    g = np.zeros_like(x)
+    g[:-1] += -400.0 * x[:-1] * (x[1:] - x[:-1]**2) - 2.0 * (1.0 - x[:-1])
+    g[1:] += 200.0 * (x[1:] - x[:-1]**2)
+    return float(f), g
+
+res = minimize(
+    rosenbrock,
+    np.full(10, -1.2),
+    jac=True,
+    method=two_sided_lbfgs,
+    options={"m": 10, "eps": 1e-6, "M": 1e6, "gtol": 1e-8, "track_kappa": True},
+)
+print(f"success={res.success}, nit={res.nit}, n_skips={res.n_skips}, max_kappa={res.max_kappa:.2e}")
+```
+
 ## Abstract (Extension Paper)
 
 *Two-Sided L-BFGS was introduced to improve the performance of standard L-BFGS in the context of large-scale, ill-conditioned nonconvex problems, doing so via filtering secant pairs (s_k, y_k) through a two-sided geometric envelope ϵ ≤ y^T_k s_k /∥s_k ∥2 and ∥y_k ∥^2/(y^T
