@@ -1,5 +1,7 @@
 # Two-Sided-L-BFGS
 
+This is the complementary repository for [Two-Sided L-BFGS](https://arxiv.org/abs/2612.36017v1), a condition-number safeguarded variant of L-BFGS ([Liu and Nocedal (1989](https://link.springer.com/article/10.1007/BF01589116)).
+
 ## Abstract (Extension Paper)
 
 *Two-Sided L-BFGS was introduced to improve the performance of standard L-BFGS in the context of large-scale, ill-conditioned nonconvex problems, doing so via filtering secant pairs (s_k, y_k) through a two-sided geometric envelope ϵ ≤ y^T_k s_k /∥s_k ∥2 and ∥y_k ∥^2/(y^T
