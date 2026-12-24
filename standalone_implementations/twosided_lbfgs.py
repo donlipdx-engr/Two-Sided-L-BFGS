@@ -9,9 +9,10 @@ with clipped Oren-Spedicato initial scaling gamma_k in [1/M, 1/eps].
 
 References:
     [1] Don Li, "On the Condition Number Upper Bound of the L-BFGS Inverse
-        Hessian Approximation Matrix," arXiv:2607.05836 (2026).
+        Hessian Approximation Matrix with a Two-Sided Geometric Envelope 
+        Safeguarding Mechanism", arXiv:2607.05836 (2026).
     [2] Don Li, "Two-Sided L-BFGS: Safeguarded Quasi-Newton Optimization with
-        Convergence Rates for ...," arXiv:2612.36017 (2026).
+        Convergence Rates for Ill-Conditioned Problems", arXiv:2612.36017 (2026).
 """
 
 from __future__ import annotations
